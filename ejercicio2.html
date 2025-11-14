@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 2 - Demostración de Output en Javascript</title>
+</head>
+<body>
+    <h1>Demostración de Output en Javascript</h1>
+    
+    <button onclick="mostrarAlerta()">Mostrar Alerta con mi Nombre</button>
+    <br><br>
+    
+    <p id="parrafo"></p>
+    <button onclick="actualizarParrafo()">Actualizar Párrafo</button>
+
+    <script>
+        // Mensaje en consola cuando se carga la página
+        console.log('Página cargada correctamente - Ejercicio 2 de JavaScript Output');
+        
+        function mostrarAlerta() {
+            alert('Mi nombre es: Usuario');
+        }
+        
+        function actualizarParrafo() {
+            document.getElementById('parrafo').textContent = '¡Texto actualizado con Javascript!';
+        }
+    </script>
+</body>
+</html>
