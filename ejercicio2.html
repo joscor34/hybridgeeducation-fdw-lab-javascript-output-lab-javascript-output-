@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 2</title>
+</head>
+<body>
+
+    <h1>Demostración de Output en Javascript</h1>
+
+    <!-- Botón que muestra alerta -->
+    <button onclick="mostrarAlerta()">Mostrar alerta</button>
+
+    <br><br>
+
+    <!-- Párrafo vacío -->
+    <p id="parrafo"></p>
+
+    <!-- Botón que actualiza el párrafo -->
+    <button onclick="actualizarParrafo()">Actualizar párrafo</button>
+
+    <script>
+        // Mensaje que aparece en consola al cargar la página
+        console.log("La página ha sido cargada correctamente.");
+
+        // Función para mostrar una alerta con tu nombre
+        function mostrarAlerta() {
+            alert("Esteban Arias");
+        }
+
+        // Función para actualizar el contenido del párrafo
+        function actualizarParrafo() {
+            document.getElementById("parrafo").textContent =
+                "¡Texto actualizado con Javascript!";
+        }
+    </script>
+
+</body>
+</html>
