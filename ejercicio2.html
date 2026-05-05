@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 2</title>
+</head>
+<body>
+  <h1>EJERCICIO 2</h1>
+  <h1>Demostración de Output en Javascript</h1>
+
+  <button onclick="mostrarAlerta()">Mostrar nombre</button>
+
+  <p id="texto"></p>
+  <button onclick="cambiarTexto()">Actualizar texto</button>
+
+  <script>
+    function mostrarAlerta() {
+      alert("Rodrigo");
+    }
+
+    function cambiarTexto() {
+      document.getElementById("texto").textContent = "¡Texto actualizado con Javascript!";
+    }
+
+    console.log("Mensaje de log: La página se ha cargado correctamente");
+  </script>
+
+</body>
+</html>
