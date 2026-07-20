@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Ejercicio 2</title>
+    </head>
+    <body>
+        <h1>Demostración de Output en Javascript</h1>
+
+        <hr />
+
+        <!--LANZAR ALERTA------------------------------------------------------>
+        <button type="button" onclick="lanzar_alerta()">Click alert</button>
+
+        <hr />
+        <!--ACTUALIZANDO PARRAFO----------------------------------------------->
+        <p id="actualizar-parrafo"></p>
+
+        <button type="button" onclick="document.getElementById('actualizar-parrafo').innerHTML = '¡Texto actualizado con Javascript!'">Actualizar texto!</button>
+
+        <hr>
+
+        <!--MENSAJE DE CARGA---------------------------------------------------->
+        
+        <!--SCRIPT-------------------------------------------------------------->
+        <script>
+            //alert("Mensaje de alerta");
+
+            function lanzar_alerta() {
+                alert("Luis Isaias Sánchez Salinas");
+            }
+            // Primera forma para lanzar un mensaje en consola cuando termina de cargar la pagina
+            function mensaje_cosola() {
+                console.log("Ya se cargo la pagina!");
+            }
+            window.onload = mensaje_cosola();
+
+            // La forma mas correcta
+            //window.onload = function () {
+            //    console.log("¡Ya se cargo la página! con funcion window.onload")
+            //}
+
+            //window.onload = mensaje_consola;
+        </script>
+        
+    </body>
+</html>
