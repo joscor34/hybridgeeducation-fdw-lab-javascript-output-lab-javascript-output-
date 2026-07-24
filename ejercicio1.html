@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Ejercicio 1 - JavaScript Output</title>
+    </head>
+    <body>
+        <!-- Párrafo vacío -->
+        <p id="mensaje"></p>
+
+        <!-- Botón de interacción -->
+        <button id="btnCambiar">Actualizar texto</button>
+
+        <script>
+            // Selección de elementos del DOM
+            const boton = document.getElementById("btnCambiar");
+            const parrafo = document.getElementById("mensaje");
+
+            // Escuchador de eventos para el clic
+            boton.addEventListener("click", () => {
+                parrafo.textContent = "¡Texto actualizado con Javascript!";
+            });
+        </script>
+    </body>
+</html>
