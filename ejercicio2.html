@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Demostración de Output en Javascript</title>
+    </head>
+    <body>
+        <!-- Título -->
+        <h1>Demostración de Output en Javascript</h1>
+
+        <!-- Botón para la alerta -->
+        <button id="btnAlerta">Mostrar mi nombre</button>
+
+        <br /><br />
+
+        <!-- Párrafo vacío y botón para actualizarlo -->
+        <p id="parrafoTexto"></p>
+        <button id="btnActualizar">Cambiar texto del párrafo</button>
+
+        <script>
+            // Mensaje en la consola al cargar la página
+            console.log(
+                "Página cargada correctamente, solo soy un mensaje random!",
+            );
+
+            // Alerta con mi nombre al hacer clic en el primer botón
+            const btnAlerta = document.getElementById("btnAlerta");
+            btnAlerta.addEventListener("click", () => {
+                alert("Bryan Alexander Morales Roblero 2504054");
+            });
+
+            // Cambiar el contenido del párrafo al hacer clic en el segundo botón
+            const btnActualizar = document.getElementById("btnActualizar");
+            const parrafoTexto = document.getElementById("parrafoTexto");
+
+            btnActualizar.addEventListener("click", () => {
+                parrafoTexto.textContent = "¡Texto actualizado con Javascript!";
+            });
+        </script>
+    </body>
+</html>
