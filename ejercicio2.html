@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demostración de Output en Javascript</title>
+</head>
+<body>
+    <h1>Demostración de Output en Javascript</h1>
+
+    <button id="mi-boton">Mostrar mi nombre</button>
+
+    <p id="mi-parrafo"></p>
+    <button id="boton-actualizar">Actualizar texto</button>
+
+    <script>
+        document.getElementById("mi-boton").addEventListener("click", function () {
+            alert("Mi nombre es Luis");
+        });
+
+        document.getElementById("boton-actualizar").addEventListener("click", function () {
+            document.getElementById("mi-parrafo").textContent =
+                "¡Texto actualizado con Javascript!";
+        });
+
+        console.log("La página se ha cargado correctamente.");
+    </script>
+</body>
+</html>
