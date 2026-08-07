@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Actualizar texto</title>
+</head>
+<body>
+  <p id="parrafo"></p>
+  <button id="boton">Actualizar texto</button>
+
+  <script>
+    document.getElementById('boton').addEventListener('click', function() {
+      document.getElementById('parrafo').textContent = '¡Texto actualizado con Javascript!';
+    });
+  </script>
+</body>
+</html>

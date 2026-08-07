@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 2</title>
+</head>
+<body>
+  <h1>Demostración de Output en Javascript</h1>
+
+  <button id="botonAlerta">Mostrar alerta</button>
+
+  <p id="parrafo"></p>
+  <button id="botonTexto">Actualizar texto</button>
+
+  <script>
+    console.log('La página se ha cargado correctamente.');
+
+    document.getElementById('botonAlerta').addEventListener('click', function() {
+      alert('Mi nombre es Claude');
+    });
+
+    document.getElementById('botonTexto').addEventListener('click', function() {
+      document.getElementById('parrafo').textContent = '¡Texto actualizado con Javascript!';
+    });
+  </script>
+</body>
+</html>
