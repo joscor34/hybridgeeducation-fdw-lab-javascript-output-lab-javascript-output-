@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 2</title>
+</head>
+<body>
+    <h1>Demostración de Output en Javascript</h1>
+
+    <button id="boton-alerta" type="button">Mostrar mi nombre</button>
+
+    <p id="parrafo"></p>
+    <button id="boton-texto" type="button">Actualizar texto</button>
+
+    <script>
+        const botonAlerta = document.getElementById("boton-alerta");
+        const parrafo = document.getElementById("parrafo");
+        const botonTexto = document.getElementById("boton-texto");
+
+        botonAlerta.addEventListener("click", () => {
+            alert("Abraham Alonzo Velazquez");
+        });
+
+        botonTexto.addEventListener("click", () => {
+            parrafo.textContent = "¡Texto actualizado con Javascript!";
+        });
+
+        window.addEventListener("load", () => {
+            console.log("La página se ha cargado correctamente.");
+        });
+    </script>
+</body>
+</html>
