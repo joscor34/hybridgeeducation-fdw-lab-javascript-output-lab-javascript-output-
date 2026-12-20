@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 2</title>
+</head>
+<body>
+    <h1>Demostración de Output en Javascript</h1>
+
+    <button onclick="mostrarAlerta()">Mostrar nombre</button>
+
+    <p id="demo"></p>
+    <button onclick="actualizarParrafo()">Actualizar texto</button>
+
+    <script>
+        // Mensaje que se imprime en la consola cuando se carga la página
+        console.log("La página se ha cargado correctamente.");
+
+        function mostrarAlerta() {
+            alert("Jonathan Omar Martinez Calderon");
+        }
+
+        function actualizarParrafo() {
+            document.getElementById("demo").innerHTML = "¡Texto actualizado con Javascript!";
+        }
+    </script>
+</body>
+</html>
